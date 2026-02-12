@@ -1,0 +1,6 @@
+(1) Check Player Progress: 
+    (1) Review Discover Points or (2) Review Trait stats 
+(2) Review Character: Check your character name and experience. 
+(3) Check Position: Display board to view current position. 
+(4) Review your Advisor: Check if the user has an advisor.  
+(5) Move Forward: Access this option to spin the virtual spinner.

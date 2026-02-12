@@ -1,0 +1,50 @@
+PathType (0 = Training Fellowship; 1 = Direct Lab Assignment) | Advisor (0 = none; 1 = Dr. Aliquot; 2 = Dr. Assembler; 3 = Dr. Pop-Gen; 4 = Dr. Bio-Script; 5 = Dr. Loci) | Description |  DiscoveryPoints (Lose or Gain)
+
+1|1|A critical DNA sample is contaminated|-500
+0|2|The main DNA sequencer machine breaks down|-200
+1|4|Your bioinformatics script has a bug|-400
+0|3|Your population model overfits! The results are meaningless|-700
+1|1|You spill an entire 96-well plate|-800
+0|2|Data storage server is full|-300
+1|5|Fatigue from long lab hours causes a major error|-1000
+0|2|Your mentor points out a fundamental flaw in your method|-500
+1|0|Budget cuts! The lab is out of your favorite brand of pipettes|-300
+0|5|Failed a pop quiz from your training fellowship mentor|-800
+1|1|Failed an experiment due to the wrong temperature|-600
+0|4|Your data pipeline corrupts a batch of other files|-800
+1|2|Your freezer breaks overnight, ruining 50 samples|-400
+0|3|Your statistical analysis mistakes a lion family group for an unrelated one|-600
+1|0|A lion tracking collar malfunctions, you lose a month of field data|-700
+0|5|Struggled to understand a complex stats model in training|-500
+1|2|The high-performance computer is down for maintenance|-300
+0|4|Misread and label and sequences the wrong lion's DNA|-500
+1|3|Your analysis of a lion's lineage is proven incorrect by new field data|-400
+0|1|A mysterious contamination shows up in your control samples|-300
+1|0|A tip from Dr. Bio-Script helps your script run 50% faster|800
+0|0|You discover an overlooked, archived tissue sample from a key lion|600
+1|0|A senior scientist praises your lab notes|500
+0|0|Your risky direct assignments pays off with surprisingly clean results|500
+1|0|You help a co-worker debug their sequence alignment code|700
+0|0|A breakthrough! Your new script works on the first try|300
+1|0|Your analysis correctly identifies the two most inbred lions in the population|1000
+0|0|An anonymous donor, impressed by the lion project, funds new sequencers|400
+1|0|You find an extra box of a rare, expensive enzyme|500
+0|0|The lion conservation team sends a "thank you" card for your data|300
+1|0|Sequencing run has an incredibly high quality score|400
+0|0|You finally master Dr. Aliquot's difficult DNA extraction protocol|600
+1|0|A new sample works perfectly for sequencing|500
+0|0|A co-workers shares a bioinformatics script that saves you a day of work|400
+1|0|You identify a rare DNA sequence in the lion population|500
+0|0|A sales rep leaves a box of free pipettes|600
+1|0|Dr. Loci is impressed by your deep understanding of the new sequencer's manual|600
+0|0|Dr. Aliquot's protocol tip doubles your DNA yield|700
+1|0|Use Dr. Bio-Script's C++ trick to automate a boring data-entry task|500
+0|0|Found a calculation error in the lion's genomic database, saving a future analysis|700
+1|0|Your data gets added to the main lion conservation databse|200
+1|0|Your data is used to successfully reunite a lost lion cub with its pride|400
+0|0|Lab-wide pizza party!|300
+1|0|Used Dr. Assembler's workflow to process a whole batch in one afternoon|500
+0|0|You noticed a pattern in the junk DNA|800
+1|0|Your analysis confirms that presence of a new gene variant|500
+0|0|The machine you need is available when you need it|600
+1|0|Your lab received new equipment|700
